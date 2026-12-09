@@ -210,7 +210,8 @@ export function useComponentMetaParser (
 
       const meta = checker.getComponentMeta(resolvedPath)
 
-      // Start from a fresh meta: the previous one still holds the output of macros the code may no longer call
+      // Start from a fresh meta: the previous one still holds the output of
+      // macros the code may no longer call
       component.meta = {
         ...refineMeta(meta, metaFields, overrides[component.pascalName] || {}),
         hash: codeHash

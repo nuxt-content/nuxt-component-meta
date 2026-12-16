@@ -7,7 +7,9 @@ export default defineEventHandler((event) => {
   // TODO: Replace via downstream config
   appendHeader(event, 'Access-Control-Allow-Origin', '*')
 
-  const componentName = (event.context.params?.['component?'] || '').replace(/\.json$/, '')
+  // Nitro v2 keys the optional param as `component?`, Nitro v3 as `component`
+  const params = event.context.params || {}
+  const componentName = (params.component || params['component?'] || '').replace(/\.json$/, '')
 
   if (componentName) {
     const meta = components[pascalCase(componentName)]

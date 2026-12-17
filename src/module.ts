@@ -22,7 +22,10 @@ export type * from './types/index'
 export default defineNuxtModule<ModuleOptions>({
   meta: {
     name: 'nuxt-component-meta',
-    configKey: 'componentMeta'
+    configKey: 'componentMeta',
+    compatibility: {
+      nuxt: '>=4.6.0'
+    }
   },
   defaults: nuxt => ({
     outputDir: nuxt.options.buildDir,

@@ -10,10 +10,10 @@
 <script setup>
 import { AmoAYunMonacoEditorVue3 } from '@amoayun/monaco-editor-vue3';
 
-import editorWorker from 'monaco-editor/esm/vs/editor/editor.worker?worker';
-import jsonWorker from 'monaco-editor/esm/vs/language/json/json.worker?worker';
-import tsWorker from 'monaco-editor/esm/vs/language/typescript/ts.worker?worker';
-import htmlWorker from 'monaco-editor/esm/vs/language/html/html.worker?worker';
+import editorWorker from 'monaco-editor/editor/editor.worker?worker';
+import jsonWorker from 'monaco-editor/language/json/json.worker?worker';
+import tsWorker from 'monaco-editor/language/typescript/ts.worker?worker';
+import htmlWorker from 'monaco-editor/language/html/html.worker?worker';
 
 
 self.MonacoEnvironment = {

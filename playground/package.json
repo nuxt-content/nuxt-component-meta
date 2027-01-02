@@ -2,7 +2,7 @@
   "private": true,
   "name": "nuxt-component-meta-playground",
   "devDependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "nuxt": "^4.7.1",
     "nuxt-component-meta": "link:.."
   },
